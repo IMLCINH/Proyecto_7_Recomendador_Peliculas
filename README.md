@@ -1,7 +1,5 @@
 # 🎬 Proyecto 7 - Recomendador de Películas (como Netflix)
 
-**Autor:** Iván
-**Proyecto:** Sistema de Recomendación
 
 ## 📋 ¿Qué hace este proyecto?
 
@@ -40,3 +38,5 @@ El modelo descubrió solo 2 grupos: películas de dibujos y películas para mayo
 ## ✅ Conclusión
 
 Con solo las notas de 4 personas ya se puede recomendar. Imagina con millones de usuarios como Netflix: así es como saben qué ponerte en portada.
+---
+Autor: Iván Martín - Científico de Datos
