@@ -38,5 +38,8 @@ El modelo descubrió solo 2 grupos: películas de dibujos y películas para mayo
 ## ✅ Conclusión
 
 Con solo las notas de 4 personas ya se puede recomendar. Imagina con millones de usuarios como Netflix: así es como saben qué ponerte en portada.
+
+<img width="1100" height="550" alt="proyecto7_recomendador_animado" src="https://github.com/user-attachments/assets/e809f1b6-2b2a-484d-98d0-06949788c842" />
+
 ---
 Autor: Iván Martín - Científico de Datos
